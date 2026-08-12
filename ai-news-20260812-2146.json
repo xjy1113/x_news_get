@@ -1,0 +1,359 @@
+{
+  "generated_at": "2026-08-12T13:46:55.700200Z",
+  "window_start": "2026-08-11T13:46:55.700200Z",
+  "window_end": "2026-08-12T13:46:55.700200Z",
+  "timezone_name": "Asia/Shanghai",
+  "hours": 24,
+  "item_count": 15,
+  "items": [
+    {
+      "event_id": 5,
+      "category": "product",
+      "title": "OpenAI详细说明Linux版ChatGPT桌面应用预览版支持的发行版，包括Ubuntu、Debian、Fedora等，并提供.deb和.rpm安装包支持x64与ARM64架构。",
+      "summary": "OpenAI详细说明Linux版ChatGPT桌面应用预览版支持的发行版，包括Ubuntu、Debian、Fedora等，并提供.deb和.rpm安装包支持x64与ARM64架构。",
+      "publisher_handle": "OpenAI",
+      "publisher_name": "OpenAI",
+      "published_at": "2026-08-11T18:41:25Z",
+      "tweet_url": "https://x.com/OpenAI/status/2087248033906094175",
+      "related_links": [
+        "http://openai.com/codex",
+        "https://t.co/BUiM8ttZnI"
+      ],
+      "likes": 752,
+      "retweets": 64,
+      "replies": 77,
+      "views": 112115,
+      "relevance_score": 100,
+      "quality_score": 90,
+      "engagement_score": 1236.7728932858095,
+      "source_keys": [
+        "OpenAI"
+      ],
+      "observations_in_window": 4
+    },
+    {
+      "event_id": 13,
+      "category": "research",
+      "title": "研究人员发现漏洞，可从OpenAI、Anthropic、Google闭源模型中提取加密的隐藏思维链（CoT）。方法是利用同厂商较弱模型解密，绕过防蒸馏保护。",
+      "summary": "研究人员发现漏洞，可从OpenAI、Anthropic、Google闭源模型中提取加密的隐藏思维链（CoT）。方法是利用同厂商较弱模型解密，绕过防蒸馏保护。",
+      "publisher_handle": "MaxForAI",
+      "publisher_name": "Max For AI",
+      "published_at": "2026-08-11T14:27:35Z",
+      "tweet_url": "https://x.com/MaxForAI/status/2087184155461452192",
+      "related_links": [],
+      "likes": 1999,
+      "retweets": 348,
+      "replies": 98,
+      "views": 303549,
+      "relevance_score": 95,
+      "quality_score": 90,
+      "engagement_score": 3832.233016205586,
+      "source_keys": [
+        "大模型"
+      ],
+      "observations_in_window": 1
+    },
+    {
+      "event_id": 2,
+      "category": "product",
+      "title": "谷歌CEO皮查伊宣布，Gemini应用月活跃用户已超10亿，是公司增长最快的产品，也是第14个达到10亿用户的产品。",
+      "summary": "谷歌CEO皮查伊宣布，Gemini应用月活跃用户已超10亿，是公司增长最快的产品，也是第14个达到10亿用户的产品。",
+      "publisher_handle": "StockMKTNewz",
+      "publisher_name": "Evan",
+      "published_at": "2026-08-11T17:07:38Z",
+      "tweet_url": "https://x.com/StockMKTNewz/status/2087224432678797538",
+      "related_links": [
+        "https://t.co/U8SpQOjMnh"
+      ],
+      "likes": 434,
+      "retweets": 20,
+      "replies": 30,
+      "views": 48236,
+      "relevance_score": 95,
+      "quality_score": 90,
+      "engagement_score": 637.3388164041252,
+      "source_keys": [
+        "Gemini"
+      ],
+      "observations_in_window": 1
+    },
+    {
+      "event_id": 3,
+      "category": "product",
+      "title": "Zep推出Observations功能，基于开源图谱引擎Graphiti，通过图谱模式识别在agent记忆系统中主动发现跨事实的隐藏模式，而不仅限于传统的存储和查询检索。",
+      "summary": "Zep推出Observations功能，基于开源图谱引擎Graphiti，通过图谱模式识别在agent记忆系统中主动发现跨事实的隐藏模式，而不仅限于传统的存储和查询检索。",
+      "publisher_handle": "akshay_pachaar",
+      "publisher_name": "Akshay 🚀",
+      "published_at": "2026-08-11T16:09:09Z",
+      "tweet_url": "https://x.com/akshay_pachaar/status/2087209715965313367",
+      "related_links": [
+        "https://github.com/getzep/graphiti",
+        "https://t.co/uR6rXYx05Y"
+      ],
+      "likes": 246,
+      "retweets": 47,
+      "replies": 15,
+      "views": 27777,
+      "relevance_score": 95,
+      "quality_score": 90,
+      "engagement_score": 613.3199961947616,
+      "source_keys": [
+        "LLM"
+      ],
+      "observations_in_window": 1
+    },
+    {
+      "event_id": 12,
+      "category": "product",
+      "title": "UnslothAI发布Unsloth Desktop，首款本地运行和训练模型的桌面应用。开源，支持Mac/Win/Linux，兼容MLX、扩散模型、GGUF等，可连接Claude Code和Codex，训练速度提升2倍、VRAM减少70%，已上线官网和GitHub。",
+      "summary": "UnslothAI发布Unsloth Desktop，首款本地运行和训练模型的桌面应用。开源，支持Mac/Win/Linux，兼容MLX、扩散模型、GGUF等，可连接Claude Code和Codex，训练速度提升2倍、VRAM减少70%，已上线官网和GitHub。",
+      "publisher_handle": "UnslothAI",
+      "publisher_name": "Unsloth AI",
+      "published_at": "2026-08-11T13:59:44Z",
+      "tweet_url": "https://x.com/UnslothAI/status/2087177146662072546",
+      "related_links": [
+        "http://unsloth.ai",
+        "https://github.com/unslothai/unsloth",
+        "https://t.co/2kXqhhvLsb",
+        "https://t.co/CYosNAQHva",
+        "https://t.co/xxBDOI9ApK",
+        "https://unsloth.ai/docs/desktop"
+      ],
+      "likes": 3961,
+      "retweets": 530,
+      "replies": 211,
+      "views": 537039,
+      "relevance_score": 95,
+      "quality_score": 88,
+      "engagement_score": 7107.938278586126,
+      "source_keys": [
+        "LLM"
+      ],
+      "observations_in_window": 1
+    },
+    {
+      "event_id": 6,
+      "category": "product",
+      "title": "Grok Bot 推出早期测试版。这是一种 AI 队友，能登录用户的工具，像用户一样操作并带回完成的工作。",
+      "summary": "Grok Bot 推出早期测试版。这是一种 AI 队友，能登录用户的工具，像用户一样操作并带回完成的工作。",
+      "publisher_handle": "bot",
+      "publisher_name": "Grok Bot",
+      "published_at": "2026-08-11T17:09:05Z",
+      "tweet_url": "https://x.com/bot/status/2087224798078517251",
+      "related_links": [
+        "https://t.co/uyfA97yo98"
+      ],
+      "likes": 25961,
+      "retweets": 2909,
+      "replies": 2107,
+      "views": 17571889,
+      "relevance_score": 95,
+      "quality_score": 85,
+      "engagement_score": 45878.818110240994,
+      "source_keys": [
+        "AI"
+      ],
+      "observations_in_window": 2
+    },
+    {
+      "event_id": 4,
+      "category": "opinion",
+      "title": "Palantir CEO表示直接购买LLM无法用于企业受监管业务，需构建本体和软件层来编排管理LLM才能产生价值，当前AI并非泡沫而是处于落地滞后期。",
+      "summary": "Palantir CEO表示直接购买LLM无法用于企业受监管业务，需构建本体和软件层来编排管理LLM才能产生价值，当前AI并非泡沫而是处于落地滞后期。",
+      "publisher_handle": "jawwwn_",
+      "publisher_name": "Jawwwn",
+      "published_at": "2026-08-11T22:48:52Z",
+      "tweet_url": "https://x.com/jawwwn_/status/2087310307286999412",
+      "related_links": [],
+      "likes": 273,
+      "retweets": 35,
+      "replies": 9,
+      "views": 41328,
+      "relevance_score": 85,
+      "quality_score": 85,
+      "engagement_score": 524.7931971171342,
+      "source_keys": [
+        "LLM"
+      ],
+      "observations_in_window": 1
+    },
+    {
+      "event_id": 1,
+      "category": "new_model",
+      "title": "马斯克对SpaceX表示，Grok将用SpaceX全部信息训练，成为“SpaceX的孩子”；透露Grok 4.6约一周后发布，4.7会很特别，并号召员工参与AI软硬件与卫星。",
+      "summary": "马斯克对SpaceX表示，Grok将用SpaceX全部信息训练，成为“SpaceX的孩子”；透露Grok 4.6约一周后发布，4.7会很特别，并号召员工参与AI软硬件与卫星。",
+      "publisher_handle": "cb_doge",
+      "publisher_name": "DogeDesigner",
+      "published_at": "2026-08-11T23:00:01Z",
+      "tweet_url": "https://x.com/cb_doge/status/2087313113230000204",
+      "related_links": [],
+      "likes": 1071,
+      "retweets": 184,
+      "replies": 95,
+      "views": 44835,
+      "relevance_score": 88,
+      "quality_score": 82,
+      "engagement_score": 1778.6076666714098,
+      "source_keys": [
+        "AI"
+      ],
+      "observations_in_window": 2
+    },
+    {
+      "event_id": 15,
+      "category": "industry",
+      "title": "推文分析谷歌多名AI高管离职背后的战略：放弃前沿模型竞争，转向通过云服务和TPU芯片销售从对手处获利。",
+      "summary": "推文分析谷歌多名AI高管离职背后的战略：放弃前沿模型竞争，转向通过云服务和TPU芯片销售从对手处获利。",
+      "publisher_handle": "Ric_RTP",
+      "publisher_name": "Ricardo",
+      "published_at": "2026-08-11T23:37:24Z",
+      "tweet_url": "https://x.com/Ric_RTP/status/2087322521393647897",
+      "related_links": [],
+      "likes": 558,
+      "retweets": 143,
+      "replies": 70,
+      "views": 102671,
+      "relevance_score": 90,
+      "quality_score": 80,
+      "engagement_score": 1378.392947199903,
+      "source_keys": [
+        "AI"
+      ],
+      "observations_in_window": 1
+    },
+    {
+      "event_id": 10,
+      "category": "opinion",
+      "title": "马斯克称明年将建成十倍于当前的AI训练集群，目标达10吉瓦。预测AI推理将走向太空，称人类目的是孕育“恒星智能”，即有意识的太阳。",
+      "summary": "马斯克称明年将建成十倍于当前的AI训练集群，目标达10吉瓦。预测AI推理将走向太空，称人类目的是孕育“恒星智能”，即有意识的太阳。",
+      "publisher_handle": "cb_doge",
+      "publisher_name": "DogeDesigner",
+      "published_at": "2026-08-11T23:04:34Z",
+      "tweet_url": "https://x.com/cb_doge/status/2087314260770930780",
+      "related_links": [],
+      "likes": 1906,
+      "retweets": 333,
+      "replies": 192,
+      "views": 572224,
+      "relevance_score": 85,
+      "quality_score": 70,
+      "engagement_score": 3169.0728754966085,
+      "source_keys": [
+        "AI"
+      ],
+      "observations_in_window": 2
+    },
+    {
+      "event_id": 8,
+      "category": "policy",
+      "title": "美国家长爆料幼儿园要求签署AI音频录制授权表，将长期追踪分析儿童语音发展，质疑其像AI训练计划。提及类似AI工具AmiraLearning。",
+      "summary": "美国家长爆料幼儿园要求签署AI音频录制授权表，将长期追踪分析儿童语音发展，质疑其像AI训练计划。提及类似AI工具AmiraLearning。",
+      "publisher_handle": "WallStreetApes",
+      "publisher_name": "Wall Street Apes",
+      "published_at": "2026-08-11T14:05:00Z",
+      "tweet_url": "https://x.com/WallStreetApes/status/2087178472489910516",
+      "related_links": [],
+      "likes": 2928,
+      "retweets": 1290,
+      "replies": 172,
+      "views": 55470,
+      "relevance_score": 75,
+      "quality_score": 70,
+      "engagement_score": 6216.736156406495,
+      "source_keys": [
+        "AI"
+      ],
+      "observations_in_window": 2
+    },
+    {
+      "event_id": 17,
+      "category": "new_model",
+      "title": "Yann LeCun转发推文称Meta再次转向开源，并共同宣布了一个新模型发布。",
+      "summary": "Yann LeCun转发推文称Meta再次转向开源，并共同宣布了一个新模型发布。",
+      "publisher_handle": "ylecun",
+      "publisher_name": "Yann LeCun",
+      "published_at": "2026-08-11T17:55:42Z",
+      "tweet_url": "https://x.com/ylecun/status/2087236530545041570",
+      "related_links": [],
+      "likes": 0,
+      "retweets": 5,
+      "replies": 0,
+      "views": 4502,
+      "relevance_score": 80,
+      "quality_score": 65,
+      "engagement_score": 94.12499120301572,
+      "source_keys": [
+        "ylecun"
+      ],
+      "observations_in_window": 1
+    },
+    {
+      "event_id": 9,
+      "category": "industry",
+      "title": "21岁美国大学生用AI虚拟女友在OnlyFans月入4.3万美元。通过四个配置文件实现全自动多模态交互，构建周期仅4周，大幅降低虚拟人成本。",
+      "summary": "21岁美国大学生用AI虚拟女友在OnlyFans月入4.3万美元。通过四个配置文件实现全自动多模态交互，构建周期仅4周，大幅降低虚拟人成本。",
+      "publisher_handle": "AiEvolutio58513",
+      "publisher_name": "AI Evolution",
+      "published_at": "2026-08-11T14:00:07Z",
+      "tweet_url": "https://x.com/AiEvolutio58513/status/2087177242602578141",
+      "related_links": [],
+      "likes": 2102,
+      "retweets": 305,
+      "replies": 91,
+      "views": 1075843,
+      "relevance_score": 85,
+      "quality_score": 60,
+      "engagement_score": 4447.386160277804,
+      "source_keys": [
+        "AI"
+      ],
+      "observations_in_window": 1
+    },
+    {
+      "event_id": 16,
+      "category": "research",
+      "title": "推文分享据称是Anthropic工程师的经验：团队从自我改进循环转向构建智能体图，不再依赖提示工程。",
+      "summary": "推文分享据称是Anthropic工程师的经验：团队从自我改进循环转向构建智能体图，不再依赖提示工程。",
+      "publisher_handle": "norvex1029",
+      "publisher_name": "Norvex",
+      "published_at": "2026-08-11T17:31:09Z",
+      "tweet_url": "https://x.com/norvex1029/status/2087230353035440452",
+      "related_links": [],
+      "likes": 467,
+      "retweets": 47,
+      "replies": 18,
+      "views": 120138,
+      "relevance_score": 85,
+      "quality_score": 60,
+      "engagement_score": 1372.9640468474706,
+      "source_keys": [
+        "Claude"
+      ],
+      "observations_in_window": 1
+    },
+    {
+      "event_id": 14,
+      "category": "opinion",
+      "title": "马斯克预测，四到五年内AI将占据SpaceX 99%的价值，并称这是一个有趣的未来。",
+      "summary": "马斯克预测，四到五年内AI将占据SpaceX 99%的价值，并称这是一个有趣的未来。",
+      "publisher_handle": "cb_doge",
+      "publisher_name": "DogeDesigner",
+      "published_at": "2026-08-11T23:10:56Z",
+      "tweet_url": "https://x.com/cb_doge/status/2087315860088140028",
+      "related_links": [
+        "https://t.co/SJRMa16GlY"
+      ],
+      "likes": 2015,
+      "retweets": 308,
+      "replies": 117,
+      "views": 194971,
+      "relevance_score": 70,
+      "quality_score": 60,
+      "engagement_score": 3034.806112374923,
+      "source_keys": [
+        "AI"
+      ],
+      "observations_in_window": 1
+    }
+  ]
+}

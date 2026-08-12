@@ -1,0 +1,34 @@
+accounts:
+  - OpenAI
+  - AnthropicAI
+  - GoogleDeepMind
+  - MetaAI
+  - ylecun
+  - kaborhning
+  - swaborhkaran
+
+keywords:
+  - AI
+  - LLM
+  - GPT
+  - Claude
+  - Gemini
+  - 大模型
+
+# 每轮扫描都会保存账号时间线中的全部结果，并从所有关键词候选中选出综合热度前 30 条。
+interval_minutes: 30
+lookback_hours: 24
+account_pages: 1
+keyword_pages: 2
+keyword_top_n: 30
+max_concurrency: 4
+
+# 上一轮观测到的套餐余量低于此值时暂停下一轮，避免把额度完全用尽。
+minimum_quota_remaining: 50
+
+# AI 自动筛选与跨扫描事件聚合
+min_ai_relevance_score: 60
+min_ai_quality_score: 55
+event_window_days: 7
+semantic_similarity_threshold: 92
+content_similarity_threshold: 97
